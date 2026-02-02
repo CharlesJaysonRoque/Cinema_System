@@ -1,0 +1,7 @@
+Conjuring|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|3|5.97|Charles|098767890|14,15,10
+Conjuring|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|3|5.97|Justine|12344321|2,1,3
+F1|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|3|5.97|Fred|876545678|3,4,5
+Jurrasic Rebirth|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|4|7.96|Angelo|7654345|14,13,12,9
+Minecraft|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|3|5.97|Cialy|345432|8,7,2
+Minecraft|2025-10-09|Cinema 1 - Bolton|7AM - 10AM|Normal|3|5.97|Phillip|5676543|19,18,17
+SUPERMAN|2024-10-08|Cinema 2 - Matina|4PM - 7PM|Diamond-Pass|2|19.98|JUSTIN NABUNTURAN|09I8734578|24,25
